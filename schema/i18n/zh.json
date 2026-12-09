@@ -1,0 +1,7 @@
+{
+  "plugin.ispconfigddns-dns.name": "ISPConfig 3 - Dynamic DNS (DDNS) Module",
+  "plugin.ispconfigddns-dns.description": "通过 ISPConfig 3 - Dynamic DNS (DDNS) Module 完成 ACME DNS-01 验证。",
+  "plugin.ispconfigddns-dns.access.serverUrl": "服务器 URL",
+  "plugin.ispconfigddns-dns.access.token": "令牌",
+  "plugin.ispconfigddns-dns.config.httpTimeout": "HTTP 超时"
+}

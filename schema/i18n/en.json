@@ -1,0 +1,7 @@
+{
+  "plugin.ispconfigddns-dns.name": "ISPConfig 3 - Dynamic DNS (DDNS) Module",
+  "plugin.ispconfigddns-dns.description": "ACME DNS-01 via ISPConfig 3 - Dynamic DNS (DDNS) Module.",
+  "plugin.ispconfigddns-dns.access.serverUrl": "API server URL (ex: https://panel.example.com:8080)",
+  "plugin.ispconfigddns-dns.access.token": "DDNS API token",
+  "plugin.ispconfigddns-dns.config.httpTimeout": "API request timeout in seconds"
+}

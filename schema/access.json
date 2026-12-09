@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ispconfigddns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.ispconfigddns-dns.access.serverUrl",
+        "required": true,
+        "inputType": "url"
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.ispconfigddns-dns.access.token",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
